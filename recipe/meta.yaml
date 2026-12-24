@@ -3,7 +3,7 @@
 
 package:
   name: r-clusterr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 87cc4c31db5a9c5435659e5ae06efc1894665291b814f66eb43c04aeb0bfd6fc
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
